@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Una carta para vos</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      background: #d6006e;
+      font-family: Georgia, serif;
+      color: #4a0028;
+    }
+
+    /* La hoja de la carta */
+    .carta {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 32px 24px;
+      background: #fff0f7;
+      border: 2px solid #ff4fa3;
+      outline: 8px solid #fff0f7;
+      border-radius: 6px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 24px;
+      font-family: "Brush Script MT", "Segoe Script", cursive;
+      font-size: 3rem;
+      font-weight: normal;
+      color: #d6006e;
+    }
+
+    h2 {
+      margin: 0 0 32px;
+      font-size: 1.15rem;
+      font-weight: normal;
+      font-style: italic;
+      line-height: 1.8;
+    }
+
+    /* La grid donde va el video */
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .grid video {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #4a0028;
+      border-radius: 6px;
+    }
+
+    .leyenda {
+      margin: 16px 0 0;
+      color: #b0005a;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="carta">
+    <h1>Feliz año nuevo señora     ♥</h1>
+
+    <h2>
+      Espero puedas darle play ❤️‍🩹.<br>
+      Te deseo lo mejor siempre.<br>
+      Te quiero.
+    </h2>
+
+    <div class="grid">
+      <!-- Poné tu video en la misma carpeta, con el nombre video.mp4 -->
+      <video controls>
+        <source src="video.mp4" type="video/mp4">
+        Tu navegador no puede reproducir el video.
+      </video>
+    </div>
+
+    <p class="leyenda">Feliz año nuevooooo!!!! shingobel shingobel 🎉♥️.</p>
+  </main>
+
+</body>
+</html>
